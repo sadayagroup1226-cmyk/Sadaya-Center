@@ -1,0 +1,21 @@
+keuangan-bisnis-app/
+├── .gitignore
+├── README.md
+├── index.html
+├── assets/
+│   ├── css/
+│   │   ├── style.css
+│   │   └── login.css
+│   └── js/
+│       ├── auth.js
+│       ├── guard.js
+│       ├── transactions.js
+│       ├── report.js
+│       └── config.example.js
+├── pages/
+│   ├── login.html
+│   ├── dashboard.html
+│   ├── transaksi.html
+│   └── laporan.html
+└── data/
+    └── sample-transactions.json
